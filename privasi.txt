@@ -1,0 +1,65 @@
+Ruang lingkup
+Kebijakan ini berlaku untuk seluruh pengumpulan dan pengolahan data melalui situs resmi KnextKing Arena, formulir pendaftaran turnamen, kanal komunikasi resmi panitia (termasuk WhatsApp kapten/admin), serta administrasi dan penyaluran hadiah untuk setiap event yang diselenggarakan KnextKing Arena.
+
+Kebijakan ini tidak berlaku bagi situs pihak ketiga, platform game resmi, aplikasi pembayaran/bank, atau layanan eksternal lain yang diakses peserta di luar kendali teknis KnextKing Arena.
+---
+Data yang kami kumpulkan
+• Identitas tim [PUBLIK, tampil di situs]: nama tim serta status pendaftaran atau pertandingan.
+• Identitas pemain [PRIVAT, hanya panitia]: nama lengkap, nick, dan ID in-game tiap pemain.
+• Domisili [PRIVAT, hanya panitia]: kota atau wilayah asal peserta dan/atau tim.
+• Kontak koordinasi [PRIVAT, hanya panitia]: nomor WhatsApp kapten yang aktif.
+• Data keuangan [PRIVAT, terbatas dan rahasia]: bukti transaksi serta rekening hadiah (nama bank/e-wallet, nomor, dan nama pemilik) bagi tim pemenang.
+---
+Tujuan penggunaan data
+• Pendaftaran dan verifikasi: memeriksa kelengkapan data, mencocokkan identitas dengan nick dan ID, serta mencegah akun ganda.
+• Validasi pembayaran: memastikan keabsahan biaya pendaftaran dari bukti transaksi.
+• Koordinasi teknis: menghubungi kapten soal jadwal, technical meeting, room, bagan, perubahan aturan, atau kendala teknis.
+• Penyaluran hadiah: mentransfer dan mengonfirmasi hadiah ke rekening yang diberikan.
+• Sportivitas: mencegah dan menyelidiki joki, akun ganda, pemalsuan identitas, atau penyalahgunaan bukti transaksi.
+• Administrasi: rekap event, pencatatan pemenang, dan perbaikan layanan.
+
+Data hanya dipakai secara sah untuk operasional dan pengelolaan turnamen.
+---
+Informasi yang tampil ke publik
+Halaman publik hanya menampilkan nama tim yang terdaftar dan statusnya (misalnya menunggu verifikasi, terdaftar, bertanding, lolos, gugur, atau juara).
+
+Nomor WhatsApp kapten, nama lengkap, ID pemain, domisili, bukti transaksi, dan rekening hadiah tidak pernah dipublikasikan. Panitia tidak menampilkan data kontak pribadi atau keuangan pada poster, bagan, klasemen, atau media sosial tanpa persetujuan terpisah.
+---
+Pengungkapan kepada pihak ketiga
+KnextKing Arena tidak menjual, menyewakan, atau memperdagangkan data pribadi untuk iklan, pemasaran, atau kepentingan komersial di luar turnamen.
+
+Pengungkapan terbatas hanya terjadi apabila:
+1. Diperlukan secara mutlak oleh panitia inti dan admin resmi untuk verifikasi pertandingan dan pencairan hadiah.
+2. Diminta secara sah berdasarkan hukum, peraturan, atau perintah pihak berwenang.
+3. Ada izin eksplisit dari kapten tim atau pemilik data.
+---
+Keamanan dan perlindungan data
+• Pembatasan akses: bukti transaksi, nomor WhatsApp kapten, dan rekening hadiah hanya dapat diakses panitia atau admin berwenang.
+• Pemisahan data: tampilan publik hanya menarik nama tim dan statusnya.
+• Kanal resmi: panitia tidak akan meminta kata sandi akun game, kode OTP, atau PIN perbankan.
+---
+Masa simpan dan penghapusan data
+Data pendaftaran disimpan selama turnamen berlangsung hingga verifikasi, pertandingan, penyaluran hadiah, rekap, dan evaluasi selesai.
+
+• Data keuangan: bukti transaksi dan rekening hadiah dihapus atau diarsipkan terbatas setelah pembayaran dan pencairan selesai tanpa sengketa.
+• Arsip turnamen: nama tim dan riwayat juara dapat tetap disimpan sebagai dokumentasi.
+---
+Hak peserta dan kapten tim
+• Koreksi: memperbaiki nama, nick, ID, domisili, atau nomor WhatsApp sebelum roster dikunci.
+• Informasi: menanyakan data tim yang tersimpan dan tujuan penggunaannya.
+• Penghapusan: meminta data pribadi dan keuangan dihapus setelah turnamen dan pencairan hadiah selesai.
+• Keberatan: melaporkan dugaan penggunaan data di luar kebijakan ini.
+---
+Tanggung jawab peserta atas data
+Kapten yang mendaftar bertanggung jawab memastikan:
+• Seluruh data benar, akurat, dan milik anggota tim yang bersangkutan.
+• Seluruh anggota tahu dan setuju datanya diserahkan untuk keperluan turnamen.
+• Bukti transaksi dan rekening hadiah sah serta dapat diverifikasi.
+---
+Pembaruan kebijakan
+KnextKing Arena dapat meninjau dan memperbarui kebijakan ini sewaktu-waktu. Setiap pembaruan dipublikasikan di halaman ini beserta tanggal terbarunya.
+---
+Kontak resmi dan permintaan privasi
+Untuk pertanyaan, koreksi data, atau permintaan penghapusan data setelah event, hubungi panitia resmi:
+WhatsApp admin resmi: 081990489205
+Menu bantuan situs: Kontak (bagian paling bawah situs)

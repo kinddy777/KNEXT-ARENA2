@@ -1,0 +1,54 @@
+Pasal 1 — Ruang Lingkup, Fungsi Web, & Kedudukan Para Pihak
+1.1 Situs web ini berfungsi sebagai media informasi, publikasi jadwal, katalog turnamen, tautan rujukan, dan/atau sarana promosi turnamen esports (khususnya Free Fire dan Mobile Legends: Bang Bang) yang diinformasikan atau diselenggarakan oleh pihak terkait.
+1.2 Kecuali dinyatakan secara tegas dan tertulis bahwa suatu turnamen dikelola langsung oleh pengelola web ini, pengelola web bukan pihak penyelenggara tunggal atau pelaksana utama turnamen.
+1.3 Tanggung jawab penuh atas jalannya pertandingan, pengaturan room/lobby, penentuan pemenang di dalam game, serta pemenuhan janji hadiah berada pada pihak penyelenggara turnamen masingmasing.
+1.4 Seluruh peserta, kapten tim, manajer tim, maupun pihak penyelenggara yang turnamennya dipromosikan di web ini wajib tunduk pada ketentuan layanan resmi dari pengembang permainan (Free Fire / Mobile Legends) serta aturan teknis khusus turnamen.
+1.5 Apabila terdapat pertentangan antara aturan umum di web ini dan aturan teknis khusus suatu turnamen, maka aturan teknis khusus tersebut berlaku selama tidak bertentangan dengan prinsip keadilan, keamanan akun, dan larangan kecurangan.
+
+Pasal 2 — Kelayakan Peserta, Komposisi Tim, & Pendaftaran
+2.1 Setiap peserta atau tim wajib memenuhi syarat kelayakan turnamen, seperti batasan usia (bila ditentukan penyelenggara), kewilayahan/server, jumlah pemain, serta status akun yang aktif dan sah.
+2.2 Peserta wajib mengisi data pendaftaran secara jujur dan akurat, termasuk Nickname, User ID, dan Server ID (untuk Mobile Legends) atau UID (untuk Free Fire), serta kontak komunikasi yang aktif.
+2.3 Kesalahan penulisan ID, Nickname, atau data kontak akibat kelalaian peserta saat mendaftar dapat berakibat pada kegagalan verifikasi atau kendala pemanggilan pertandingan.
+2.4 Untuk format tim/skuad, susunan pemain inti, pemain cadangan (substitute), serta batas waktu perubahan atau penguncian roster (lock roster) mengikuti jadwal dan aturan masing-masing turnamen.
+2.5 Seorang pemain tidak diperbolehkan terdaftar atau bermain di lebih dari satu tim/skuad dalam turnamen yang sama, kecuali diizinkan secara jelas oleh aturan turnamen tersebut. Ketentuan & Aturan Promosi Turnamen Esports (Free Fire & MLBB)
+2.6 Penggunaan akun ganda (multi-account) untuk mengakali aturan kuota, bracket, atau batas peserta dilarang kecuali diatur lain oleh penyelenggara.
+
+Pasal 3 — Biaya Pendaftaran, Hadiah (Prize Pool), & Pembatalan
+3.1 Informasi mengenai biaya pendaftaran (termasuk bila turnamen bersifat gratis atau berbayar), metode pembayaran yang diumumkan, serta batas waktu konfirmasi harus dicantumkan secara jelas sebelum pendaftaran ditutup.
+3.2 Rincian hadiah (prize pool), baik berupa uang tunai, diamond/item dalam game, merchandise, slot lanjutan, maupun bentuk lain, wajib dijelaskan secara transparan beserta perkiraan waktu penyalurannya.
+3.3 Penyelenggara wajib mencantumkan ketentuan pengembalian dana (refund) atau penyesuaian hadiah apabila turnamen ditunda, dibatalkan, atau tidak memenuhi kuota peserta minimum.
+3.4 Pengelola web berhak menolak, menahan penayangan, meminta perbaikan, atau menghapus (take down) promosi turnamen apabila informasi biaya, hadiah, atau kontak penyelenggara tidak jelas atau terindikasi menyesatkan.
+3.5 Pengelola web tidak menjamin atau menanggung pencairan hadiah maupun pengembalian biaya pendaftaran atas turnamen milik penyelenggara pihak ketiga.
+
+Pasal 4 — Jadwal, Check-in, Room Pertandingan, & Teknis Laga
+4.1 Seluruh jadwal pertandingan mengikuti zona waktu yang ditetapkan dalam pengumuman turnamen (misalnya WIB, WITA, atau WIT).
+4.2 Peserta wajib melakukan check-in dan memasuki custom room atau lobby tepat waktu sesuai batas toleransi yang ditetapkan oleh panitia/admin pertandingan.
+4.3 Keterlambatan melewati batas toleransi tanpa alasan sah yang diterima panitia dapat mengakibatkan walkover (WO), kekalahan otomatis pada gim/ronde terkait, atau diskualifikasi sesuai aturan turnamen.
+4.4 Setiap peserta bertanggung jawab atas kesiapan perangkat (smartphone/tablet), kapasitas baterai, versi aplikasi game yang terbaru, serta kestabilan koneksi internet masing-masing.
+4.5 Gangguan koneksi, lowbat, atau kendala perangkat di sisi peserta bukan kewajiban panitia untuk mengulang pertandingan, kecuali diatur lain dalam regulasi resmi turnamen tersebut.
+4.6 Peserta wajib menyimpan bukti tangkapan layar (screenshot) hasil akhir pertandingan (tampilan hasil, papan skor, tanggal/jam, dan ID pertandingan bila ada) untuk membantu verifikasi jika terjadi perbedaan hasil.
+
+Pasal 5 — Ketentuan Khusus Free Fire & Mobile Legends
+5.1 Pada turnamen Free Fire, pengaturan mode (seperti Battle Royale atau Clash Squad), sistem penilaian (placement point dan kill point, bila digunakan), aturan custom room, serta kehadiran observer/panitia mengikuti pengumuman resmi turnamen.
+5.2 Pada turnamen Free Fire, penggunaan fitur atau pengaturan pihak ketiga yang memberikan keuntungan tidak wajar di luar pengaturan resmi permainan dilarang keras. Ketentuan & Aturan Promosi Turnamen Esports (Free Fire & MLBB)
+5.3 Pada turnamen Mobile Legends: Bang Bang, format seri (Best of 1, Best of 3, Best of 5, sistem gugur, atau fase grup), mekanisme draft pick, serta aturan pause (bila diizinkan) mengikuti ketentuan panitia.
+5.4 Permintaan remake atau pause pada Mobile Legends hanya berlaku sesuai syarat yang ditetapkan penyelenggara (misalnya kendala teknis pada awal laga atau bug tertentu) dan wajib segera dilaporkan ke panitia sebelum pertandingan berlanjut jauh.
+5.5 Jika terjadi pembaruan patch atau maintenance resmi dari pengembang game menjelang atau saat turnamen berlangsung, jadwal atau teknis pertandingan dapat disesuaikan oleh penyelenggara agar tetap adil.
+
+Pasal 6 — Sportivitas, Larangan Kecurangan, & Sanksi
+6.1 Seluruh peserta dilarang keras menggunakan cheat, mod, skrip ilegal, macro terlarang, peretas, eksploitasi bug, atau tindakan curang lainnya dalam bentuk apa pun.
+6.2 Tindakan ghosting (memantau siaran langsung/streaming lawan saat pertandingan berlangsung), penggunaan jasa joki, atau memainkan akun orang lain secara tidak sah dilarang keras.
+6.3 Pengaturan hasil pertandingan (match fixing), pengaturan skor/posisi, atau tindakan tidak sportif lain yang merusak integritas kompetisi dilarang.
+6.4 Peserta dan penyelenggara wajib menjaga etika komunikasi; dilarang melakukan toxic berlebihan, penghinaan, ujaran kebencian, ancaman, pelecehan, doxing (menyebarkan data pribadi orang lain), maupun penipuan.
+6.5 Pelanggaran terhadap ketentuan ini dapat dikenai sanksi bertahap atau langsung, berupa peringatan resmi, pengurangan poin, kekalahan diskualifikasi (forfeit), pembatalan hak hadiah, pemblokiran dari turnamen berikutnya, serta penghapusan promosi dari web.
+
+Pasal 7 — Perlindungan Data, Keamanan Akun, & Hak Kekayaan Intelektual
+7.1 Informasi yang dikirimkan pengguna melalui formulir atau kanal di web digunakan sesuai tujuan informasi dan koordinasi turnamen.
+7.2 Pengguna diimbau tidak mengunggah atau membagikan informasi pribadi sensitif yang tidak diperlukan (seperti foto identitas resmi, alamat rumah lengkap, atau data keuangan pribadi yang tidak relevan).
+7.3 Pengelola web dan penyelenggara turnamen yang sah tidak pernah meminta password akun game, kode verifikasi OTP, atau akses login akun pribadi peserta untuk keperluan pendaftaran maupun pertandingan.
+7.4 Pihak yang mengirimkan materi promosi (poster, logo, banner, atau teks) ke web menyatakan bahwa materi tersebut tidak melanggar hak cipta atau hak pihak ketiga mana pun. Ketentuan & Aturan Promosi Turnamen Esports (Free Fire & MLBB)
+
+Pasal 8 — Batasan Tanggung Jawab & Perubahan Ketentuan
+8.1 Pengelola web tidak bertanggung jawab atas kerugian materiil maupun immateriil yang timbul akibat kelalaian pengguna, kesalahan transfer dana, kegagalan menjaga keamanan akun sendiri, atau wanprestasi pihak penyelenggara turnamen.
+8.2 Web ini tidak menjamin ketersediaan layanan tanpa gangguan teknis, pemeliharaan sistem, atau perubahan tautan/informasi yang berasal dari pihak eksternal.
+8.3 Pengelola web berhak mengubah, menambah, atau memperbarui pasal-pasal dalam ketentuan ini sewaktu-waktu sesuai kebutuhan operasional dan perkembangan kebijakan.
